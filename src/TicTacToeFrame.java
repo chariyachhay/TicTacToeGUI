@@ -25,7 +25,7 @@ public class TicTacToeFrame extends JFrame
 
         setLayout(new BorderLayout());
 
-        // Panel for the board
+        // panel for the board
         JPanel boardPanel = new JPanel();
         boardPanel.setLayout(new GridLayout(3, 3));
 
@@ -42,7 +42,7 @@ public class TicTacToeFrame extends JFrame
             }
         }
 
-        // Quit button
+        // quit button
         quitButton = new JButton("Quit");
         quitButton.addActionListener(new ActionListener()
         {
